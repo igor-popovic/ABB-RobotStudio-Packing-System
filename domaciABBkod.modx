@@ -1,0 +1,566 @@
+MODULE Module1
+    
+CONST robtarget Target_100:=[[477.110336645,-0.2,528.9],[0.5,0,0.866025404,0],[0,-1,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_10_2:=[[63.649,101.514,102],[0,1,0,0],[-1,0,1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_10:=[[63.649,101.514,52],[0,1,0,0],[0,0,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_20_2:=[[172.096,96.762,102],[0,0,1,0],[-1,0,1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_20:=[[172.096,96.762,52],[0,0,1,0],[0,0,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_30_2:=[[297.364,96.433,102],[0,0,1,0],[-1,0,1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_30:=[[297.364,96.433,52],[0,0,1,0],[0,0,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+
+var robtarget Target_40_2:=[[70.849,68.661,102],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_40:=[[70.847,68.647,52],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_50_2:=[[70.849,164.102,102],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_50:=[[70.847,164.105,52],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_60_2:=[[70.849,258.552,102],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_60:=[[70.847,258.55,52],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_70_2:=[[167.109,258.552,102],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_70:=[[167.107,258.55,52],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_80_2:=[[167.109,164.102,102],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_80:=[[167.107,162.948,52],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+var robtarget Target_90_2:=[[167.109,68.652,102],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+VAR robtarget Target_90:=[[167.107,68.647,52],[0,0,1,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+
+CONST robtarget Target_10_2_real:=[[63.649,101.514,102],[0,1,0,0],[-1,0,1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_10_real:=[[63.649,101.514,52],[0,1,0,0],[0,0,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_20_2_real:=[[172.096,96.762,102],[0,0,1,0],[-1,0,1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_20_real:=[[172.096,96.762,52],[0,0,1,0],[0,0,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_30_2_real:=[[297.364,96.433,102],[0,0,1,0],[-1,0,1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_30_real:=[[297.364,96.433,52],[0,0,1,0],[0,0,0,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_40_2_real:=[[70.849,68.661,102],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_40_real:=[[70.847,68.647,52],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_50_2_real:=[[70.849,164.102,102],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_50_real:=[[70.847,164.105,52],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_60_2_real:=[[70.849,258.552,102],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_60_real:=[[70.847,258.55,52],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_70_2_real:=[[167.109,258.552,102],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_70_real:=[[167.107,258.55,52],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_80_2_real:=[[167.109,164.102,102],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_80_real:=[[167.107,162.948,52],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+CONST robtarget Target_90_2_real:=[[167.109,68.652,102],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+VAR robtarget Target_90_real:=[[167.107,68.647,52],[0,1,0,0],[0,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];
+
+
+VAR num dimX;
+VAR num dimY;
+VAR num teta;
+VAR num id_1001{3};
+VAR num id_1002{3};
+VAR num id_1003{3};
+VAR num id_1004{3};
+VAR num brKomp;
+VAR num niz{5};
+VAR num kutija{6};
+VAR num magacini{3};
+!main
+VAR num da;
+VAR num radim;
+VAR num prazno;
+!obradi
+VAR num slot;
+
+VAR num yaw_new;
+VAR num yawR;
+VAR num yawT;
+
+PROC main()
+    
+    SimulateCamera dimX,dimY,teta;
+    TPReadNum radim,"Da li zelite da robot počne sa radom (1-DA, 0-NE)?";
+    inicijalizacija;
+    
+    WHILE radim=1 DO
+        
+        IF radim=1 THEN 
+            TPReadNum brKomp,"Unesite koliko uredjaja zelite da izaberete (1-5):";
+            IF brKomp>5 THEN 
+                brKomp:=5;
+            ENDIF
+            IF brKomp<1 THEN 
+                brKomp:=1;
+            ENDIF
+            FOR i From 1 TO brKomp DO
+                TPWrite "unesite id uredjaja čije djelove želite";
+                TPReadNum niz{i},"";
+            ENDFOR
+            FOR i from 1 TO brKomp DO
+                TPWrite NumToStr(niz{i},0);
+            ENDFOR
+            
+            TPReadNum da,"Da li zelite da pocnemo sa pakovanjem (1-DA, 0-NE)?";
+            IF da=1 THEN
+                SetDO RobotActive,1;
+                FOR i from 1 TO brKomp DO
+                    obradi(niz{i});
+                ENDFOR
+            ENDIF
+        ENDIF
+        
+        TPReadNum radim,"Da li zelite da robot nastavi sa radom (1-DA, 0-NE)?";
+        
+    ENDWHILE
+    
+    SetDO RobotActive,0;
+    
+ENDPROC
+
+PROC obradi(num id)
+    
+    IF slot=7 THEN
+        isprazni;
+    ENDIF
+    
+    IF id=1001 THEN
+        
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+        IF magacini{2}=0 THEN
+            dopuniMagacin(2);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_20;
+        nadjiPlacePath;
+        magacini{2} := magacini{2}-1;
+        
+        IF magacini{3}=0 THEN
+            dopuniMagacin(3);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_30;
+        nadjiPlacePath;
+        magacini{3} := magacini{3}-1;
+         
+     ELSEIF id=1002 THEN
+         
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+        IF magacini{3}=0 THEN
+            dopuniMagacin(3);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_30;
+        nadjiPlacePath; 
+        magacini{3} := magacini{3}-1;
+        
+    ELSEIF id=1003 THEN
+        
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+        IF magacini{2}=0 THEN
+            dopuniMagacin(2);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_20;
+        nadjiPlacePath;
+        magacini{2} := magacini{2}-1;
+        
+        IF magacini{3}=0 THEN
+            dopuniMagacin(3);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_30;
+        nadjiPlacePath;
+        magacini{3} := magacini{3}-1;
+        
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+        IF magacini{2}=0 THEN
+            dopuniMagacin(2);
+        ENDIF
+        IF slot = 7 THEN
+            isprazni;
+        ENDIF
+        Path_20;
+        nadjiPlacePath;
+        magacini{2} := magacini{2}-1;
+        
+        IF magacini{3}=0 THEN
+            dopuniMagacin(3);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_30;
+        nadjiPlacePath;
+        magacini{3} := magacini{3}-1;
+        
+    ELSE
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+         
+        IF magacini{1}=0 THEN
+            dopuniMagacin(1);
+        ENDIF
+        IF slot=7 THEN
+            isprazni;
+        ENDIF
+        Path_10;
+        nadjiPlacePath;
+        magacini{1} := magacini{1}-1;
+        
+    ENDIF
+    
+ENDPROC
+
+PROC nadjiPlacePath()
+    
+    pomjeraj;
+    IF    slot = 1 THEN Path_40; kutija{1}:=1; slot := 2;
+    ELSEIF slot = 2 THEN Path_50; kutija{2}:=1; slot := 3;
+    ELSEIF slot = 3 THEN Path_60; kutija{3}:=1; slot := 4;
+    ELSEIF slot = 4 THEN Path_70; kutija{4}:=1; slot := 5;
+    ELSEIF slot = 5 THEN Path_80; kutija{5}:=1; slot := 6;
+    ELSEIF slot = 6 THEN Path_90; kutija{6}:=1; slot := 7;
+    ELSE
+        
+        isprazni;
+        pomjeraj;
+        Path_40; kutija{1}:=1; slot := 2; 
+    ENDIF
+
+ENDPROC
+
+PROC inicijalizacija()
+    
+    pomjeraj;   
+    
+    id_1001:=[1,1,1];
+    id_1002:=[2,0,1];
+    id_1003:=[2,2,2];
+    id_1004:=[3,0,0];
+    FOR i FROM 1 TO 6 DO
+        kutija{i}:=0;
+    ENDFOR
+    FOR i FROM 1 TO 3 DO
+        magacini{i}:=10;
+    ENDFOR
+    
+    slot:=1;
+    
+ENDPROC
+
+PROC isprazni()
+    
+    TPWrite "kutija je puna, ispraznite je";
+    !GoHome;
+    WaitTime 5;
+    SetDO RobotActive,0;
+    FOR i FROM 1 TO 6 DO
+        kutija{i}:=0;
+    ENDFOR
+    slot:=1;
+    TPWrite "kutija je ispražnjena";
+    SetDO RobotActive,1; !ovo mozda treba na neko drugo mjesto tj. van isprazni
+    
+ENDPROC
+
+PROC dopuniMagacin(num b)
+    TPWrite "magacin je prazan";
+    !GoHome;
+    WaitTime 5;
+    SetDO RobotActive,0;
+    magacini{b} := 10;
+    TPWrite "magacin je dopunjen";
+    SetDO RobotActive,1;
+ENDPROC
+
+PROC pomjeraj()
+    Target_10   := UpdateTargetPosition(Target_10, dimX, dimY, teta);
+    Target_10 := ppABC(Target_10, Target_10_real);
+    Target_20   := UpdateTargetPosition(Target_20, dimX, dimY, teta);
+    Target_20 := ppABC(Target_20, Target_20_real);
+    Target_30   := UpdateTargetPosition(Target_30, dimX, dimY, teta);
+    Target_30 := ppABC(Target_30, Target_30_real);
+    Target_40   := UpdateTargetPosition(Target_40, dimX, dimY, teta);
+    Target_40 := pp(Target_40, Target_40_real);
+    Target_50   := UpdateTargetPosition(Target_50, dimX, dimY, teta);
+    Target_50 := pp(Target_50, Target_50_real);
+    Target_60   := UpdateTargetPosition(Target_60, dimX, dimY, teta);
+    Target_60 := pp(Target_60, Target_60_real);
+    Target_70   := UpdateTargetPosition(Target_70, dimX, dimY, teta);
+    Target_70 := pp(Target_70, Target_70_real);
+    Target_80   := UpdateTargetPosition(Target_80, dimX, dimY, teta);
+    Target_80 := pp(Target_80, Target_80_real);
+    Target_90   := UpdateTargetPosition(Target_90, dimX, dimY, teta);
+    Target_90 := pp(Target_90, Target_90_real);
+    
+    Target_10_2 := UpdateTargetPosition(Target_10_2, dimX, dimY, teta);
+    Target_10_2 := ppABC(Target_10_2, Target_10_2_real);
+    Target_20_2 := UpdateTargetPosition(Target_20_2, dimX, dimY, teta);
+    Target_20_2 := ppABC(Target_20_2, Target_20_2_real);
+    Target_30_2 := UpdateTargetPosition(Target_30_2, dimX, dimY, teta);
+    Target_30_2 := ppABC(Target_30_2, Target_30_2_real);
+    Target_40_2 := UpdateTargetPosition(Target_40_2, dimX, dimY, teta);
+    Target_40_2 := pp(Target_40_2, Target_40_2_real);
+    Target_50_2 := UpdateTargetPosition(Target_50_2, dimX, dimY, teta);
+    Target_50_2 := pp(Target_50_2, Target_50_2_real);
+    Target_60_2 := UpdateTargetPosition(Target_60_2, dimX, dimY, teta);
+    Target_60_2 := pp(Target_60_2, Target_60_2_real);
+    Target_70_2 := UpdateTargetPosition(Target_70_2, dimX, dimY, teta);
+    Target_70_2 := pp(Target_70_2, Target_70_2_real);
+    Target_80_2 := UpdateTargetPosition(Target_80_2, dimX, dimY, teta);
+    Target_80_2 := pp(Target_80_2, Target_80_2_real);
+    Target_90_2 := UpdateTargetPosition(Target_90_2, dimX, dimY, teta);
+    Target_90_2 := pp(Target_90_2, Target_90_2_real);
+
+ENDPROC
+
+FUNC robtarget pp(robtarget tren, robtarget real)
+    
+    IF (tren.trans.x - real.trans.x > 10) THEN
+        tren.trans.x := real.trans.x + 10;
+    ENDIF
+    IF (-tren.trans.x + real.trans.x > 10) THEN
+        tren.trans.x := real.trans.x - 10;
+    ENDIF
+    
+    IF (tren.trans.y - real.trans.y > 10) THEN
+        tren.trans.y := real.trans.y + 10;
+    ENDIF
+    IF (-tren.trans.y + real.trans.y > 10) THEN
+        tren.trans.y := real.trans.y - 10;
+    ENDIF
+    
+    RETURN tren;
+    
+ENDFUNC 
+
+FUNC robtarget ppABC(robtarget tren, robtarget real)
+    
+    
+    IF (tren.trans.x - real.trans.x > 10) THEN
+        tren.trans.x := real.trans.x + 10;
+    ENDIF
+    IF (-tren.trans.x + real.trans.x > 10) THEN
+        tren.trans.x := real.trans.x - 10;
+    ENDIF
+    
+    IF (tren.trans.y - real.trans.y > 10) THEN
+        tren.trans.y := real.trans.y + 10;
+    ENDIF
+    IF (-tren.trans.y + real.trans.y > 10) THEN
+        tren.trans.y := real.trans.y - 10;
+    ENDIF
+    
+   tren := pz(tren,real); 
+   
+    RETURN tren;
+    
+ENDFUNC 
+
+FUNC num YawDeg(orient ori)
+    VAR num w; VAR num x; VAR num y; VAR num z;
+    VAR num yawRad;
+
+    w := ori.q1;
+    x := ori.q2;
+    y := ori.q3;
+    z := ori.q4;
+
+    yawRad := ATan2( 2*(w*z + x*y), 1 - 2*(y*y + z*z) );
+    RETURN yawRad * 180.0/pi;
+ENDFUNC
+
+FUNC robtarget pz(robtarget tren, robtarget real)
+    VAR num yawT; VAR num yawR; VAR num d;
+
+    yawT := YawDeg(tren.rot);
+    yawR := YawDeg(real.rot);
+    d := yawT - yawR;
+
+    WHILE d > 180 DO d := d - 360; ENDWHILE
+    WHILE d < -180 DO d := d + 360; ENDWHILE
+
+    IF d < -10 THEN
+        d := -10;
+    ENDIF
+    IF d > 10 THEN
+        d := 10;
+    ENDIF
+
+    tren.rot := OrientZYX(d, 0, 0) * real.rot;
+    RETURN tren;
+ENDFUNC
+
+FUNC robtarget UpdateTargetPosition(robtarget originalTarget, num dX, num dY, num dTheta)
+    VAR robtarget updatedTarget;
+    updatedTarget := originalTarget;
+    updatedTarget.trans.x := originalTarget.trans.x + dX;
+    updatedTarget.trans.y := originalTarget.trans.y + dY;
+    updatedTarget.rot := OrientZYX(dTheta, 0, 0) * originalTarget.rot;
+    RETURN updatedTarget;
+ENDFUNC
+
+
+PROC SimulateCamera(VAR num dimX, VAR num dimY, VAR num teta)
+    dimX := -40 + rand() *80;
+    dimY := -40 + rand() *80;
+    teta :=-180 + rand() * 360;
+ENDPROC
+
+PROC GoHome()
+    MoveJ Target_100, v500, z0, Vakuum_Griepr \WObj:=wobj0;
+ENDPROC
+
+
+PROC Path_10()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_10_2,v500,z0,Vakuum_Griepr\WObj:=Pick1;
+    MoveL Target_10,v100,fine,Vakuum_Griepr\WObj:=Pick1;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,1;
+    WaitTime 0.5;
+    MoveL Target_10_2,v100,fine,Vakuum_Griepr\WObj:=Pick1;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_20()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_20_2,v500,z0,Vakuum_Griepr\WObj:=Pick2;
+    MoveL Target_20,v100,fine,Vakuum_Griepr\WObj:=Pick2;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,1;
+    WaitTime 0.5;
+    MoveL Target_20_2,v100,fine,Vakuum_Griepr\WObj:=Pick2;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_30()
+    MoveJ Target_100,v500,z0,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_30_2,v500,z0,Vakuum_Griepr\WObj:=Pick3;
+    MoveL Target_30,v100,fine,Vakuum_Griepr\WObj:=Pick3;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,1;
+    WaitTime 0.5;
+    MoveL Target_30_2,v100,fine,Vakuum_Griepr\WObj:=Pick3;
+    MoveJ Target_100,v500,z0,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_40()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_40_2,v500,z0,Vakuum_Griepr\WObj:=Place;
+    MoveL Target_40,v100,fine,Vakuum_Griepr\WObj:=Place;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,0;
+    WaitTime 0.5;
+    MoveL Target_40_2,v100,fine,Vakuum_Griepr\WObj:=Place;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_50()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_50_2,v500,z0,Vakuum_Griepr\WObj:=Place;
+    MoveL Target_50,v100,fine,Vakuum_Griepr\WObj:=Place;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,0;
+    WaitTime 0.5;
+    MoveL Target_50_2,v100,fine,Vakuum_Griepr\WObj:=Place;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_60()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_60_2,v500,z0,Vakuum_Griepr\WObj:=Place;
+    MoveL Target_60,v100,fine,Vakuum_Griepr\WObj:=Place;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,0;
+    WaitTime 0.5;
+    MoveL Target_60_2,v100,fine,Vakuum_Griepr\WObj:=Place;
+    MoveJ Target_100,v500,z0,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_70()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_70_2,v500,z0,Vakuum_Griepr\WObj:=Place;
+    MoveL Target_70,v100,fine,Vakuum_Griepr\WObj:=Place;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,0;
+    WaitTime 0.5;
+    MoveL Target_70_2,v100,fine,Vakuum_Griepr\WObj:=Place;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    ENDPROC
+PROC Path_80()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_80_2,v500,z0,Vakuum_Griepr\WObj:=Place;
+    MoveL Target_80,v100,fine,Vakuum_Griepr\WObj:=Place;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,0;
+    WaitTime 0.5;
+    MoveL Target_80_2,v100,fine,Vakuum_Griepr\WObj:=Place;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC
+PROC Path_90()
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+    MoveJ Target_90_2,v500,z0,Vakuum_Griepr\WObj:=Place;
+    MoveL Target_90,v100,fine,Vakuum_Griepr\WObj:=Place;
+    WaitTime \InPos,0.1;
+    SetDO Nosac,0;
+    WaitTime 0.5;
+    MoveL Target_90_2,v100,fine,Vakuum_Griepr\WObj:=Place;
+    MoveJ Target_100,v500,z100,Vakuum_Griepr\WObj:=wobj0;
+ENDPROC 
+
+ENDMODULE
